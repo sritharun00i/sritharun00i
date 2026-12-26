@@ -1,10 +1,10 @@
-# 👋 Hi, I'm Sri Tharun
+# 👋 Hi, I'm Sri Tharun Vuppu
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=DFF776&center=true&vCenter=true&width=900&height=70&lines=Python+%26+AI+Engineer;Machine+Learning+%26+Deep+Learning;LLMs+%7C+Transformers+%7C+RAG;Building+Intelligent+Systems" alt="Typing SVG" />
 </p>
 
-<h3 align="center">Python Engineer | Machine Learning | Deep Learning | Generative AI</h3>
+<h3 align="center"> Machine Learning | Deep Learning | Generative AI | Python </h3>
 
 <p align="center">
   Building intelligent systems through data, algorithms, deep learning, and large language models.
